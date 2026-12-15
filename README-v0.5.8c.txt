@@ -1,3 +1,0 @@
-v0.5.8c Windows integration
-Build the solution before launching to rebuild the Companion (now a build dependency). Close old Companion instances first. The Companion has only its web content and native close control, always on top, with saved window bounds and a single-instance mutex. Main opens after the server starts. The server remains WinExe; Visual Studio may still open its own debug terminal, which is controlled by Visual Studio, not the server. Run the built EXE directly to avoid that terminal. Creator credit is in the footer. Portable server still requires separate Companion deployment for Pin.
-Windows build and runtime not tested in this environment.

@@ -1,1 +1,0 @@
-v0.5.7m: Dynamic event references, relative SOL preview, chronological ordering, server validation. Prototype only; verify timing and interlocks before operational use. Windows compilation not tested.

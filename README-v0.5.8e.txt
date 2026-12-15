@@ -1,1 +1,0 @@
-Creator credit moved to Settings, lower right, for all roles. SSE streams now observe application shutdown cancellation, including local clients. Tray requests normal host shutdown. Existing synchronous atomic state saves retained. Windows build and shutdown timing not tested. Companion is not forcibly closed.

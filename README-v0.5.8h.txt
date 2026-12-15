@@ -1,1 +1,0 @@
-Standalone SS correction: existing standalone timer corrections no longer require a local pre-watch. Start acknowledgement, full workflow validation, future-time rejection and correction history retained. Undo SS clears acknowledgement. Windows runtime not tested.

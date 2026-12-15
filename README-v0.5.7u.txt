@@ -1,1 +1,0 @@
-v0.5.7u: Remove event enable checkboxes (legacy disabled rows retained). Invalid interlocks can be saved after warning; blocking disabled for incomplete interlocks. Other event dependency validation retained. Curved naval-style SVG hourglass with clipped sand. Windows build/runtime not tested.

@@ -1,1 +1,0 @@
-SeisTimer v0.5.6 — flat footer, larger countdown, compact content, original single-next-event Mini. Based on user-provided v0.5.5. Reset handler and SSE server unchanged. Browser-specific display preference persists. No server-side networking changes.

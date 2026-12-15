@@ -1,1 +1,0 @@
-v0.5.7p: responsive touch layout, in-flow countdown, wrapped offline warning. Desktop and server unchanged. Mobile full view prioritizes timeline; desktop companion pin hidden on narrow touch screens.
