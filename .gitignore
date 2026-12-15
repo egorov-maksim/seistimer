@@ -1,0 +1,42 @@
+# Build output
+bin/
+obj/
+publish/
+*.dll
+*.exe
+*.pdb
+
+# IDE / OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+
+# Runtime data: operation state, saved profiles, user database, sign-in keys
+SeisTimerData/
+data/
+keys/
+*.db
+*.db-shm
+*.db-wal
+seistimer-state.json
+seistimer-profiles.json
+seistimer-network.json
+seistimer-links.json
+seistimer-links.json.tmp
+last-reset.json
+*.tmp
+*.log
+
+# Secrets and local configuration
+.env
+.env.*
+appsettings.*.local.json
+*.pfx
+*.p12
+*.pem
+*.key
+secrets.json

@@ -1,0 +1,1 @@
+v0.5.7t: Apply closes after successful verified save, including when activation is deferred. SOL reference available in empty profiles; selecting it creates SOL if needed. Explicit Add SOL reference button. Repeating editor uses one row with horizontal scrolling on narrow screens. JavaScript syntax and reference smoke tests passed; Windows build not tested.

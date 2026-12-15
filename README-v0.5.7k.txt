@@ -1,0 +1,1 @@
+v0.5.7k: Companion simplified to frameless WebView content with no URL/Open/Pinned toolbar; always-on-top. Page pin returns to normal browser and closes Companion. Single-instance Companion mutex prevents duplicate windows and attempts to focus the existing instance. Server and timer logic unchanged.

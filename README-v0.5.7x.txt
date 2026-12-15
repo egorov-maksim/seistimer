@@ -1,0 +1,3 @@
+Timestamp correction test build, based on v0.5.7w.
+Recorded protected starts can be corrected only when recorded pre-watch and configured clearance support the corrected timestamp. Future corrections and corrections invalidating an existing protected start are rejected. External-clearance-only protected starts remain blocked. Existing correction history and downstream scheduling retained. No new authentication is introduced: Main is a UI role, not an authenticated identity. Trusted isolated test LAN only. Not validated for operational use.
+Test on Windows: valid correction, too-early correction, missing clearance, future correction, prerequisite correction, and phone/PC synchronization. Preserve local data and .gitignore.

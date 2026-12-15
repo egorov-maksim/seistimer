@@ -1,0 +1,1 @@
+v0.5.7s: clear all timing interlock references when none of the referenced events remain in the configuration. Partial deletions and disabled references still require review. Existing MMO/PAM validation remains. Windows build not tested.

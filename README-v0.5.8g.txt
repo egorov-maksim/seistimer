@@ -1,0 +1,1 @@
+Portable publish fix: exclude Companion project reference during portable/self-contained publishing. Normal development reference retained. Use Publish-Portable.cmd. Companion remains separate. Windows publish not tested in this environment.

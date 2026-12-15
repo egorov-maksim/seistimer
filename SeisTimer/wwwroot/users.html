@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SeisTimer — Users</title><link rel="icon" href="/favicon.ico?v=060"><link rel="stylesheet" href="/style.css?v=060"></head><body>
+<div class="admin-shell">
+  <header class="top"><div><div class="brand">⚓ SeisTimer</div><div class="subtitle">USERS &amp; ACTIVITY LOG</div></div><nav class="topnav"><a class="btn" href="/">← Timer</a><button class="btn" id="signOut">Sign out</button></nav></header>
+  <p id="status" class="admin-status" role="status" aria-live="polite"></p>
+  <section class="panel admin-panel"><h2>Add user</h2>
+    <form class="admin-form" id="addForm" autocomplete="off">
+      <label>Username<input name="username" required maxlength="32" autocapitalize="none" spellcheck="false" placeholder="e.g. j.smith"></label>
+      <label>Display name (optional)<input name="displayName" maxlength="60" placeholder="e.g. John Smith"></label>
+      <label>Role<select name="role" id="newRole"></select></label>
+      <label>Password (min. 8 characters)<input name="password" type="password" required minlength="8" autocomplete="new-password"></label>
+      <button class="btn" type="submit">＋ Add user</button>
+    </form>
+  </section>
+  <section class="panel admin-panel"><h2>Users</h2>
+    <table class="user-table"><thead><tr><th>User</th><th>Role</th><th>Status</th><th>Last sign-in</th><th>Actions</th></tr></thead><tbody id="userRows"></tbody></table>
+    <p class="muted">Changing a user's role, password or status signs them out on all devices.</p>
+  </section>
+  <section class="panel admin-panel"><h2>Activity log</h2>
+    <p class="muted">Sign-ins, user changes and every recorded operation change, newest first.</p>
+    <div class="audit-list"><table class="user-table"><thead><tr><th>Time</th><th>User</th><th>Action</th><th>Detail</th></tr></thead><tbody id="auditRows"></tbody></table></div>
+    <button class="btn" id="refreshAudit">Refresh</button>
+  </section>
+</div>
+<script src="/users.js?v=060"></script></body></html>

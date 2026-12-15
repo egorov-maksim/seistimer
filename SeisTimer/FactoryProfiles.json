@@ -1,0 +1,242 @@
+{
+  "3e37686fba044bcdbd78d64db7cdbbf3": {
+    "id": "3e37686fba044bcdbd78d64db7cdbbf3",
+    "name": "SDC moves during rough weather",
+    "preMinutes": 5,
+    "softMinutes": 5,
+    "maxSsMinutes": 50,
+    "warningSeconds": 60,
+    "events": [
+      {
+        "id": "custom-b79ae3f8-26fd-4f44-8c29-c1d1c4b802cc",
+        "label": "Move SDC",
+        "anchor": "Repeat",
+        "offsetMinutes": 0,
+        "role": "All",
+        "enabled": true,
+        "repeatMinutes": 360,
+        "firstTime": "00:00",
+        "fromActual": true
+      }
+    ],
+    "preWatchStartEventId": null,
+    "clearanceEventId": null,
+    "preventEventId": null,
+    "useUtc": false
+  },
+  "8af8d0b4ef69427280e02b68e755a41d": {
+    "id": "8af8d0b4ef69427280e02b68e755a41d",
+    "name": "Standard Seismic Operation",
+    "preMinutes": 5,
+    "softMinutes": 5,
+    "maxSsMinutes": 50,
+    "warningSeconds": 60,
+    "events": [
+      {
+        "id": "pre",
+        "label": "Start Pre-watch",
+        "anchor": "SOL",
+        "offsetMinutes": -64,
+        "role": "All",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "gunners",
+        "label": "Call Gunners for air",
+        "anchor": "SOL",
+        "offsetMinutes": -40,
+        "role": "All",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "custom-57147014-f613-41d9-b9a1-88320649e505",
+        "label": "Call MMO/PAM for clearance.",
+        "anchor": "SOL",
+        "offsetMinutes": -30,
+        "role": "All",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "ss",
+        "label": "SS Start",
+        "anchor": "SOL",
+        "offsetMinutes": -30,
+        "role": "All",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "full",
+        "label": "Call MMO / Full volume",
+        "anchor": "SS",
+        "offsetMinutes": 21,
+        "role": "All",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "sol",
+        "label": "SOL",
+        "anchor": "SOL",
+        "offsetMinutes": 0,
+        "role": "Gunners",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      }
+    ],
+    "preWatchStartEventId": "pre",
+    "clearanceEventId": "custom-57147014-f613-41d9-b9a1-88320649e505",
+    "preventEventId": "ss",
+    "useUtc": true
+  },
+  "fd06a37298fb42d39ce2e0bab29d600d": {
+    "id": "fd06a37298fb42d39ce2e0bab29d600d",
+    "name": "Gemini SoftStart",
+    "preMinutes": 30,
+    "softMinutes": 24,
+    "maxSsMinutes": 50,
+    "warningSeconds": 2,
+    "events": [
+      {
+        "id": "pre",
+        "label": "Start Pre-watch",
+        "anchor": "SOL",
+        "offsetMinutes": -64,
+        "role": "Gunners",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "gunners",
+        "label": "Call Gunners for air [34 BAR]",
+        "anchor": "pre",
+        "offsetMinutes": 25,
+        "role": "All",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "custom-d1715a3e-454f-460d-a34e-9dac5b2c8084",
+        "label": "Start Noise records",
+        "anchor": "pre",
+        "offsetMinutes": 25,
+        "role": "Main",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "custom-78cd9611-e1b7-4d0f-9e47-cbaf1a9a81a0",
+        "label": "Clerify with MMO/PAM for SS",
+        "anchor": "pre",
+        "offsetMinutes": 30,
+        "role": "Gunners",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "ss",
+        "label": "SS Start",
+        "anchor": "pre",
+        "offsetMinutes": 30,
+        "role": "All",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "ecr6",
+        "label": "Call ECR [60 bar]",
+        "anchor": "SS",
+        "offsetMinutes": 6,
+        "role": "ECR",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "ecr12",
+        "label": "Call ECR [86 bar]",
+        "anchor": "SS",
+        "offsetMinutes": 12,
+        "role": "ECR",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "ecr18",
+        "label": "Call ECR for [112 bar]",
+        "anchor": "SS",
+        "offsetMinutes": 18,
+        "role": "ECR",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "ecr24",
+        "label": "Call ECR for [131 bar]",
+        "anchor": "SS",
+        "offsetMinutes": 24,
+        "role": "ECR",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "full",
+        "label": "Call MMO / Full volume",
+        "anchor": "SS",
+        "offsetMinutes": 24,
+        "role": "All",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      },
+      {
+        "id": "sol",
+        "label": "SOL",
+        "anchor": "SOL",
+        "offsetMinutes": 0,
+        "role": "All",
+        "enabled": true,
+        "repeatMinutes": 1,
+        "firstTime": "00:00",
+        "fromActual": false
+      }
+    ],
+    "preWatchStartEventId": "pre",
+    "clearanceEventId": "custom-78cd9611-e1b7-4d0f-9e47-cbaf1a9a81a0",
+    "preventEventId": "ss",
+    "useUtc": true
+  }
+}
